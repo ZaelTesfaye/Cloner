@@ -1,0 +1,13 @@
+# Binaries
+*.exe
+*.exe~
+
+# Test artifacts
+*.test
+*.out
+
+# env file
+.env
+
+# Cloned sites
+clones/
